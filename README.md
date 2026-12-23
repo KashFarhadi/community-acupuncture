@@ -21,17 +21,15 @@ Dr. Flora Arzanipour brings over 15 years of experience in Traditional Chinese M
 
 Chronic pain, stress and anxiety, digestive issues, insomnia, allergies, fertility support, headaches, women's health, and more.
 
-## Development
+## Run it
 
-This site is built with React and Vite.
+This site is built with React and Vite. It needs Node.js 20.19 or later (or 22.12 or later).
 
 ```bash
-# Install dependencies
-npm install
-
-# Run development server
-npm run dev
-
-# Build for production
-npm run build
+npm ci            # install the locked dependencies
+npm run dev       # http://localhost:5173/community-acupuncture/
+npm run build     # production build in dist/
+npm run preview   # serve the build at http://localhost:4173/community-acupuncture/
 ```
+
+A push to `main` deploys the site to GitHub Pages.
